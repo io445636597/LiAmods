@@ -1,0 +1,298 @@
+[
+  {
+    "name": "EndministratorMale",
+    "raw_name": "Endministrator (Male)",
+    "cn_name": "管理员（男）",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/EndministratorMale.png"
+  },
+  {
+    "name": "EndministratorFemale",
+    "raw_name": "Endministrator (Female)",
+    "cn_name": "管理员 (女)",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/EndministratorFemale.png"
+  },
+  {
+    "name": "Estella",
+    "raw_name": "Estella",
+    "cn_name": "埃特拉",
+    "rarity": "4",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Estella.png"
+  },
+  {
+    "name": "Perlica",
+    "raw_name": "Perlica",
+    "cn_name": "佩丽卡",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Perlica.png"
+  },
+  {
+    "name": "Ember",
+    "raw_name": "Ember",
+    "cn_name": "余烬",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Ember.png"
+  },
+  {
+    "name": "ChenQianyu",
+    "raw_name": "Chen Qianyu",
+    "cn_name": "陈千语",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/ChenQianyu.png"
+  },
+  {
+    "name": "Avywenna",
+    "raw_name": "Avywenna",
+    "cn_name": "艾维文娜",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Avywenna.png"
+  },
+  {
+    "name": "Laevatain",
+    "raw_name": "Laevatain",
+    "cn_name": "莱万汀",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Laevatain.png"
+  },
+  {
+    "name": "Snowshine",
+    "raw_name": "Snowshine",
+    "cn_name": "昼雪",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Snowshine.png"
+  },
+  {
+    "name": "Xaihi",
+    "raw_name": "Xaihi",
+    "cn_name": "赛希",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Xaihi.png"
+  },
+  {
+    "name": "Gilberta",
+    "raw_name": "Gilberta",
+    "cn_name": "洁尔佩塔",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Gilberta.png"
+  },
+  {
+    "name": "Yvonne",
+    "raw_name": "Yvonne",
+    "cn_name": "伊冯",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Yvonne.png"
+  },
+  {
+    "name": "Ardelia",
+    "raw_name": "Ardelia",
+    "cn_name": "艾尔黛拉",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Ardelia.png"
+  },
+  {
+    "name": "Arclight",
+    "raw_name": "Arclight",
+    "cn_name": "弧光",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Arclight.png"
+  },
+  {
+    "name": "Alesh",
+    "raw_name": "Alesh",
+    "cn_name": "阿列什",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Alesh.png"
+  },
+  {
+    "name": "Fluorite",
+    "raw_name": "Fluorite",
+    "cn_name": "萤石",
+    "rarity": "4",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Fluorite.png"
+  },
+  {
+    "name": "LastRite",
+    "raw_name": "Last Rite",
+    "cn_name": "别礼",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/LastRite.png"
+  },
+  {
+    "name": "Lifeng",
+    "raw_name": "Lifeng",
+    "cn_name": "黎风",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Lifeng.png"
+  },
+  {
+    "name": "Wulfgard",
+    "raw_name": "Wulfgard",
+    "cn_name": "狼卫",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Wulfgard.png"
+  },
+  {
+    "name": "Catcher",
+    "raw_name": "Catcher",
+    "cn_name": "卡契尔",
+    "rarity": "4",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Catcher.png"
+  },
+  {
+    "name": "Akekuri",
+    "raw_name": "Akekuri",
+    "cn_name": "秋栗",
+    "rarity": "4",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Akekuri.png"
+  },
+  {
+    "name": "Antal",
+    "raw_name": "Antal",
+    "cn_name": "安塔尔",
+    "rarity": "4",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Antal.png"
+  },
+  {
+    "name": "DaPan",
+    "raw_name": "Da Pan",
+    "cn_name": "大潘",
+    "rarity": "5",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/DaPan.png"
+  },
+  {
+    "name": "Pogranichnik",
+    "raw_name": "Pogranichnik",
+    "cn_name": "骏卫",
+    "rarity": "6",
+    "release_date": "2026-02-13",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Pogranichnik.png"
+  },
+  {
+    "name": "Tangtang",
+    "raw_name": "Tangtang",
+    "cn_name": "汤汤",
+    "rarity": "6",
+    "release_date": "2026-03-12",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Tangtang.png"
+  },
+  {
+    "name": "Rossi",
+    "raw_name": "Rossi",
+    "cn_name": "洛茜",
+    "rarity": "6",
+    "release_date": "2026-03-29",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Rossi.png"
+  },
+  {
+    "name": "ZhuangFangyi",
+    "raw_name": "Zhuang Fangyi",
+    "cn_name": "庄方宜",
+    "rarity": "6",
+    "release_date": "2026-04-17",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/ZhuangFangyi.png"
+  },
+  {
+    "name": "MiFu",
+    "raw_name": "MiFu",
+    "cn_name": "弭弗",
+    "rarity": "6",
+    "release_date": "2026-06-05",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/MiFu.png"
+  },
+  {
+    "name": "Camille",
+    "raw_name": "Camille",
+    "cn_name": "卡缪",
+    "rarity": "6",
+    "release_date": "2026-06-26",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Camille.png"
+  },
+  {
+    "name": "Arcane",
+    "raw_name": "Arcane",
+    "cn_name": "诀",
+    "rarity": "6",
+    "release_date": "2026-07-16",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Arcane.png"
+  },
+  {
+    "name": "Liino",
+    "raw_name": "Liino",
+    "cn_name": "梨诺",
+    "rarity": "6",
+    "release_date": "2026-07-16",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Liino.png"
+  },
+  {
+    "name": "Purrchena",
+    "raw_name": "Purrchena",
+    "cn_name": "噗切娜",
+    "rarity": "5",
+    "release_date": "2026-09-02",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Purrchena.png"
+  },
+  {
+    "name": "Typhoeus",
+    "raw_name": "Typhoeus",
+    "cn_name": "提弗洛斯",
+    "rarity": "5",
+    "release_date": "2026-09-02",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Typhoeus.png"
+  },
+  {
+    "name": "ArgentFlow",
+    "raw_name": "Argent Flow",
+    "cn_name": "明河",
+    "rarity": "6",
+    "release_date": "2026-10-06",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/ArgentFlow.png"
+  },
+  {
+    "name": "Si",
+    "raw_name": "Si",
+    "cn_name": "祀",
+    "rarity": "6",
+    "release_date": "2026-10-06",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Si.png"
+  },
+  {
+    "name": "Kay",
+    "raw_name": "Kay",
+    "cn_name": "小刻",
+    "rarity": "6",
+    "release_date": "2026-11-25",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Kay.png"
+  },
+  {
+    "name": "Mimino",
+    "raw_name": "Mimino",
+    "cn_name": "米米诺",
+    "rarity": "5",
+    "release_date": "2026-11-21",
+    "avatar": "https://raw.githubusercontent.com/Moonholder/JASM-GameAssets/main/Endfield/Images/Characters/Mimino.png"
+  }
+]

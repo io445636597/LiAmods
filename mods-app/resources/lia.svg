@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>LiAmods</title>
+  <defs>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop stop-color="#439aff"/>
+      <stop offset=".5" stop-color="#2f6fed"/>
+      <stop offset="1" stop-color="#203ac4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#blue)"/>
+  <path fill="#1735ae" opacity=".45" d="M44 184L113 54L149 90L214 90L252 128V194Q252 252 194 252H112Z"/>
+  <path fill="#fff" d="M76 54H116L87 162H195L185 199H54Q40 199 44 184Z"/>
+  <path fill="#70f6ff" d="M143 72H219L212 99H136Z"/>
+  <path fill="#a0efff" d="M131 117H207L200 144H124Z"/>
+</svg>

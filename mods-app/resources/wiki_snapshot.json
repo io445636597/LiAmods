@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Soldier11",
+    "raw_name": "Soldier 11",
+    "cn_name": "「11号」",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Seed",
+    "raw_name": "Seed",
+    "cn_name": "「席德」",
+    "rarity": "S",
+    "release_date": "2025年09月04日"
+  },
+  {
+    "name": "Trigger",
+    "raw_name": "Trigger",
+    "cn_name": "「扳机」",
+    "rarity": "S",
+    "release_date": "2025年04月02日"
+  },
+  {
+    "name": "AlexandrinaSebastian",
+    "raw_name": "Alexandrina Sebastian",
+    "cn_name": "丽娜",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Yixuan",
+    "raw_name": "Yixuan",
+    "cn_name": "仪玄",
+    "rarity": "S",
+    "release_date": "2025年06月06日"
+  },
+  {
+    "name": "YidhariMurphy",
+    "raw_name": "Yidhari Murphy",
+    "cn_name": "伊德海莉",
+    "rarity": "S",
+    "release_date": "2025年11月05日"
+  },
+  {
+    "name": "EvelynChevalier",
+    "raw_name": "Evelyn Chevalier",
+    "cn_name": "伊芙琳",
+    "rarity": "S",
+    "release_date": "2025年02月12日"
+  },
+  {
+    "name": "Pyrois",
+    "raw_name": "Pyrois",
+    "cn_name": "佩洛伊斯",
+    "rarity": "S",
+    "release_date": "2026年06月17日"
+  },
+  {
+    "name": "ClaretFlint",
+    "raw_name": "Claret Flint",
+    "cn_name": "克拉蕾",
+    "rarity": "S",
+    "release_date": "2026年09月09日"
+  },
+  {
+    "name": "CaesarKing",
+    "raw_name": "Caesar King",
+    "cn_name": "凯撒",
+    "rarity": "S",
+    "release_date": "2024年09月25日"
+  },
+  {
+    "name": "Sunna",
+    "raw_name": "Sunna",
+    "cn_name": "千夏",
+    "rarity": "S",
+    "release_date": "2026年02月06日"
+  },
+  {
+    "name": "NangongYu",
+    "raw_name": "Nangong Yu",
+    "cn_name": "南宫羽",
+    "rarity": "S",
+    "release_date": "2026年03月24日"
+  },
+  {
+    "name": "Kafka",
+    "raw_name": "Kafka",
+    "cn_name": "卡芙卡",
+    "rarity": "S",
+    "release_date": "2027年01月01日"
+  },
+  {
+    "name": "LuciaElowen",
+    "raw_name": "Lucia Elowen",
+    "cn_name": "卢西娅",
+    "rarity": "S",
+    "release_date": "2025年10月15日"
+  },
+  {
+    "name": "CorinWickes",
+    "raw_name": "Corin Wickes",
+    "cn_name": "可琳",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "YeShunguang",
+    "raw_name": "Ye Shunguang",
+    "cn_name": "叶瞬光",
+    "rarity": "S",
+    "release_date": "2025年12月30日"
+  },
+  {
+    "name": "OrphieMagnusson&Magus",
+    "raw_name": "Orphie Magnusson & Magus",
+    "cn_name": "奥菲丝&「鬼火」",
+    "rarity": "S",
+    "release_date": "2025年09月24日"
+  },
+  {
+    "name": "NicoleDemara",
+    "raw_name": "Nicole Demara",
+    "cn_name": "妮可",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "AntonIvanov",
+    "raw_name": "Anton Ivanov",
+    "cn_name": "安东",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "AnbyDemara",
+    "raw_name": "Anby Demara",
+    "cn_name": "安比",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Cissia",
+    "raw_name": "Cissia",
+    "cn_name": "希希芙",
+    "rarity": "S",
+    "release_date": "2026年04月15日"
+  },
+  {
+    "name": "SigriddeL'Azur",
+    "raw_name": "Sigrid de L'Azur",
+    "cn_name": "希格莉德",
+    "rarity": "S",
+    "release_date": "2026年08月19日"
+  },
+  {
+    "name": "AsabaHarumasa",
+    "raw_name": "Asaba Harumasa",
+    "cn_name": "悠真",
+    "rarity": "S",
+    "release_date": "2024年12月18日"
+  },
+  {
+    "name": "Starlight-Billy",
+    "raw_name": "Starlight - Billy",
+    "cn_name": "星徽·比利",
+    "rarity": "S",
+    "release_date": "2026年05月27日"
+  },
+  {
+    "name": "Promeia",
+    "raw_name": "Promeia",
+    "cn_name": "普罗米娅",
+    "rarity": "S",
+    "release_date": "2026年05月06日"
+  },
+  {
+    "name": "BenBigger",
+    "raw_name": "Ben Bigger",
+    "cn_name": "本",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "ZhuYuan",
+    "raw_name": "Zhu Yuan",
+    "cn_name": "朱鸢",
+    "rarity": "S",
+    "release_date": "2024年07月24日"
+  },
+  {
+    "name": "BurniceWhite",
+    "raw_name": "Burnice White",
+    "cn_name": "柏妮思",
+    "rarity": "S",
+    "release_date": "2024年10月16日"
+  },
+  {
+    "name": "UkinamiYuzuha",
+    "raw_name": "Ukinami Yuzuha",
+    "cn_name": "柚叶",
+    "rarity": "S",
+    "release_date": "2025年07月16日"
+  },
+  {
+    "name": "TsukishiroYanagi",
+    "raw_name": "Tsukishiro Yanagi",
+    "cn_name": "柳",
+    "rarity": "S",
+    "release_date": "2024年11月06日"
+  },
+  {
+    "name": "GraceHoward",
+    "raw_name": "Grace Howard",
+    "cn_name": "格莉丝",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "JuFufu",
+    "raw_name": "Ju Fufu",
+    "cn_name": "橘福福",
+    "rarity": "S",
+    "release_date": "2025年06月25日"
+  },
+  {
+    "name": "BillyKid",
+    "raw_name": "Billy Kid",
+    "cn_name": "比利",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "PulchraFellini",
+    "raw_name": "Pulchra Fellini",
+    "cn_name": "波可娜",
+    "rarity": "A",
+    "release_date": "2025年03月12日"
+  },
+  {
+    "name": "RoxyIfritaPryce",
+    "raw_name": "Roxy Ifrita Pryce",
+    "cn_name": "洛克茜",
+    "rarity": "S",
+    "release_date": "2026年09月30日"
+  },
+  {
+    "name": "PiperWheel",
+    "raw_name": "Piper Wheel",
+    "cn_name": "派派",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "PanYinhu",
+    "raw_name": "Pan Yinhu",
+    "cn_name": "潘引壶",
+    "rarity": "A",
+    "release_date": "2025年06月06日"
+  },
+  {
+    "name": "Zhao",
+    "raw_name": "Zhao",
+    "cn_name": "照",
+    "rarity": "S",
+    "release_date": "2025年12月30日"
+  },
+  {
+    "name": "AliceThymefield",
+    "raw_name": "Alice Thymefield",
+    "cn_name": "爱丽丝",
+    "rarity": "S",
+    "release_date": "2025年08月06日"
+  },
+  {
+    "name": "Aria",
+    "raw_name": "Aria",
+    "cn_name": "爱芮",
+    "rarity": "S",
+    "release_date": "2026年03月04日"
+  },
+  {
+    "name": "NekomiyaMana",
+    "raw_name": "Nekomiya Mana",
+    "cn_name": "猫又",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "KoledaBelobog",
+    "raw_name": "Koleda Belobog",
+    "cn_name": "珂蕾妲",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Dialyn",
+    "raw_name": "Dialyn",
+    "cn_name": "琉音",
+    "rarity": "S",
+    "release_date": "2025年11月26日"
+  },
+  {
+    "name": "KomanoManato",
+    "raw_name": "Komano Manato",
+    "cn_name": "真斗",
+    "rarity": "A",
+    "release_date": "2025年10月15日"
+  },
+  {
+    "name": "Robin",
+    "raw_name": "Robin",
+    "cn_name": "知更鸟",
+    "rarity": "S",
+    "release_date": "2026年12月02日"
+  },
+  {
+    "name": "JaneDoe",
+    "raw_name": "Jane Doe",
+    "cn_name": "简",
+    "rarity": "S",
+    "release_date": "2024年09月04日"
+  },
+  {
+    "name": "VelinaAirgid",
+    "raw_name": "Velina Airgid",
+    "cn_name": "维琳娜",
+    "rarity": "S",
+    "release_date": "2026年06月17日"
+  },
+  {
+    "name": "AstraYao",
+    "raw_name": "Astra Yao",
+    "cn_name": "耀嘉音",
+    "rarity": "S",
+    "release_date": "2025年01月22日"
+  },
+  {
+    "name": "Banyue",
+    "raw_name": "Banyue",
+    "cn_name": "般岳",
+    "rarity": "S",
+    "release_date": "2025年12月17日"
+  },
+  {
+    "name": "EllenJoe",
+    "raw_name": "Ellen Joe",
+    "cn_name": "艾莲",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Soukaku",
+    "raw_name": "Soukaku",
+    "cn_name": "苍角",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "VonLycaon",
+    "raw_name": "Von Lycaon",
+    "cn_name": "莱卡恩",
+    "rarity": "S",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Lighter",
+    "raw_name": "Lighter",
+    "cn_name": "莱特",
+    "rarity": "S",
+    "release_date": "2024年11月27日"
+  },
+  {
+    "name": "PhoenixReffaella",
+    "raw_name": "Phoenix Reffaella",
+    "cn_name": "菲欧妮",
+    "rarity": "S",
+    "release_date": "2026年10月21日"
+  },
+  {
+    "name": "RemielleDan",
+    "raw_name": "Remielle Dan",
+    "cn_name": "蕾米埃尔",
+    "rarity": "S",
+    "release_date": "2026年07月29日"
+  },
+  {
+    "name": "VivianBanshee",
+    "raw_name": "Vivian Banshee",
+    "cn_name": "薇薇安",
+    "rarity": "S",
+    "release_date": "2025年04月23日"
+  },
+  {
+    "name": "NormaHollowell",
+    "raw_name": "Norma Hollowell",
+    "cn_name": "诺姆",
+    "rarity": "S",
+    "release_date": "2026年07月08日"
+  },
+  {
+    "name": "SethLowell",
+    "raw_name": "Seth Lowell",
+    "cn_name": "赛斯",
+    "rarity": "A",
+    "release_date": "2024年09月04日"
+  },
+  {
+    "name": "SeverianLowell",
+    "raw_name": "Severian Lowell",
+    "cn_name": "赛维里安",
+    "rarity": "S",
+    "release_date": "2026年11月11日"
+  },
+  {
+    "name": "HoshimiMiyabi",
+    "raw_name": "Hoshimi Miyabi",
+    "cn_name": "雅",
+    "rarity": "S",
+    "release_date": "2024年12月18日"
+  },
+  {
+    "name": "Hugo",
+    "raw_name": "Hugo",
+    "cn_name": "雨果",
+    "rarity": "S",
+    "release_date": "2025年05月14日"
+  },
+  {
+    "name": "Soldier0-Anby",
+    "raw_name": "Soldier 0 - Anby",
+    "cn_name": "零号·安比",
+    "rarity": "S",
+    "release_date": "2025年03月12日"
+  },
+  {
+    "name": "Lucy",
+    "raw_name": "Lucy",
+    "cn_name": "露西",
+    "rarity": "A",
+    "release_date": "2024年07月04日"
+  },
+  {
+    "name": "Qingyi",
+    "raw_name": "Qingyi",
+    "cn_name": "青衣",
+    "rarity": "S",
+    "release_date": "2024年08月14日"
+  },
+  {
+    "name": "Eldreda",
+    "raw_name": "Eldreda",
+    "cn_name": "艾尔妲·挽昼",
+    "rarity": "S",
+    "release_date": "2026年12月02日"
+  },
+  {
+    "name": "Lindverne",
+    "raw_name": "Lindverne",
+    "cn_name": "林德薇恩·挽昼",
+    "rarity": "S",
+    "release_date": "2026年12月02日"
+  },
+  {
+    "name": "Dracaene",
+    "raw_name": "Dracaene",
+    "cn_name": "德蕾琪娜·挽昼",
+    "rarity": "S",
+    "release_date": "2026年12月02日"
+  }
+]

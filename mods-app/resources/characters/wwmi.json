@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Sanhua",
+    "raw_name": "Sanhua",
+    "cn_name": "散华",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_7_UI.png"
+  },
+  {
+    "name": "Baizhi",
+    "raw_name": "Baizhi",
+    "cn_name": "白芷",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_6_UI.png"
+  },
+  {
+    "name": "Lingyang",
+    "raw_name": "Lingyang",
+    "cn_name": "凌阳",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_14_UI.png"
+  },
+  {
+    "name": "Zhezhi",
+    "raw_name": "Zhezhi",
+    "cn_name": "折枝",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_27_UI.png"
+  },
+  {
+    "name": "Youhu",
+    "raw_name": "Youhu",
+    "cn_name": "釉瑚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_31_UI.png"
+  },
+  {
+    "name": "Carlotta",
+    "raw_name": "Carlotta",
+    "cn_name": "珂莱塔",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_32_UI.png"
+  },
+  {
+    "name": "Hiyuki",
+    "raw_name": "Hiyuki",
+    "cn_name": "绯雪",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_67_UI.png"
+  },
+  {
+    "name": "Lucilla",
+    "raw_name": "Lucilla",
+    "cn_name": "洛瑟菈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_66_UI.png"
+  },
+  {
+    "name": "Chixia",
+    "raw_name": "Chixia",
+    "cn_name": "炽霞",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2_UI.png"
+  },
+  {
+    "name": "Encore",
+    "raw_name": "Encore",
+    "cn_name": "安可",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_8_UI.png"
+  },
+  {
+    "name": "Mortefi",
+    "raw_name": "Mortefi",
+    "cn_name": "莫特斐",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_13_UI.png"
+  },
+  {
+    "name": "Changli",
+    "raw_name": "Changli",
+    "cn_name": "长离",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_26_UI.png"
+  },
+  {
+    "name": "Brant",
+    "raw_name": "Brant",
+    "cn_name": "布兰特",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_44_UI.png"
+  },
+  {
+    "name": "Lupa",
+    "raw_name": "Lupa",
+    "cn_name": "露帕",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_46_UI.png"
+  },
+  {
+    "name": "Galbrena",
+    "raw_name": "Galbrena",
+    "cn_name": "嘉贝莉娜",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_55_UI.png"
+  },
+  {
+    "name": "Mornye",
+    "raw_name": "Mornye",
+    "cn_name": "莫宁",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_61_UI.png"
+  },
+  {
+    "name": "Aemeath",
+    "raw_name": "Aemeath",
+    "cn_name": "爱弥斯",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_53_UI.png"
+  },
+  {
+    "name": "Denia",
+    "raw_name": "Denia",
+    "cn_name": "达妮娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_64_UI.png"
+  },
+  {
+    "name": "Calcharo",
+    "raw_name": "Calcharo",
+    "cn_name": "卡卡罗",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_18_UI.png"
+  },
+  {
+    "name": "Yinlin",
+    "raw_name": "Yinlin",
+    "cn_name": "吟霖",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_17_UI.png"
+  },
+  {
+    "name": "Yuanwu",
+    "raw_name": "Yuanwu",
+    "cn_name": "渊武",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_15_UI.png"
+  },
+  {
+    "name": "Jinhsi",
+    "raw_name": "Jinhsi",
+    "cn_name": "今汐",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_24_UI.png"
+  },
+  {
+    "name": "XiangliYao",
+    "raw_name": "Xiangli Yao",
+    "cn_name": "相里要",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_25_UI.png"
+  },
+  {
+    "name": "Augusta",
+    "raw_name": "Augusta",
+    "cn_name": "奥古斯塔",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_51_UI.png"
+  },
+  {
+    "name": "Buling",
+    "raw_name": "Buling",
+    "cn_name": "卜灵",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_58_UI.png"
+  },
+  {
+    "name": "Rebecca",
+    "raw_name": "Rebecca",
+    "cn_name": "丽贝卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_69_UI.png"
+  },
+  {
+    "name": "Yangyang",
+    "raw_name": "Yangyang",
+    "cn_name": "秧秧",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1_UI.png"
+  },
+  {
+    "name": "Aalto",
+    "raw_name": "Aalto",
+    "cn_name": "秋水",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_12_UI.png"
+  },
+  {
+    "name": "Jiyan",
+    "raw_name": "Jiyan",
+    "cn_name": "忌炎",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_11_UI.png"
+  },
+  {
+    "name": "Jianxin",
+    "raw_name": "Jianxin",
+    "cn_name": "鉴心",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_23_UI.png"
+  },
+  {
+    "name": "RoverAero",
+    "raw_name": "Rover: Aero",
+    "cn_name": "漂泊者·气动",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4_UI.png"
+  },
+  {
+    "name": "Ciaccona",
+    "raw_name": "Ciaccona",
+    "cn_name": "夏空",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_37_UI.png"
+  },
+  {
+    "name": "RoverAero2",
+    "raw_name": "Rover: Aero",
+    "cn_name": "漂泊者·气动",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_5_UI.png"
+  },
+  {
+    "name": "Cartethyia",
+    "raw_name": "Cartethyia",
+    "cn_name": "卡提希娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_40_UI.png"
+  },
+  {
+    "name": "Iuno",
+    "raw_name": "Iuno",
+    "cn_name": "尤诺",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_48_UI.png"
+  },
+  {
+    "name": "Qiuyuan",
+    "raw_name": "Qiuyuan",
+    "cn_name": "仇远",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_56_UI.png"
+  },
+  {
+    "name": "Sigrika",
+    "raw_name": "Sigrika",
+    "cn_name": "西格莉卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_65_UI.png"
+  },
+  {
+    "name": "RoverSpectro",
+    "raw_name": "Rover: Spectro",
+    "cn_name": "漂泊者·衍射",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4_UI.png"
+  },
+  {
+    "name": "RoverSpectro2",
+    "raw_name": "Rover: Spectro",
+    "cn_name": "漂泊者·衍射",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_5_UI.png"
+  },
+  {
+    "name": "Verina",
+    "raw_name": "Verina",
+    "cn_name": "维里奈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_3_UI.png"
+  },
+  {
+    "name": "Lumi",
+    "raw_name": "Lumi",
+    "cn_name": "灯灯",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_30_UI.png"
+  },
+  {
+    "name": "Shorekeeper",
+    "raw_name": "Shorekeeper",
+    "cn_name": "守岸人",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_28_UI.png"
+  },
+  {
+    "name": "Phoebe",
+    "raw_name": "Phoebe",
+    "cn_name": "菲比",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_45_UI.png"
+  },
+  {
+    "name": "Zani",
+    "raw_name": "Zani",
+    "cn_name": "赞妮",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_38_UI.png"
+  },
+  {
+    "name": "Chisa",
+    "raw_name": "Chisa",
+    "cn_name": "千咲",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_57_UI.png"
+  },
+  {
+    "name": "Lynae",
+    "raw_name": "Lynae",
+    "cn_name": "琳奈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_60_UI.png"
+  },
+  {
+    "name": "LuukHerssen",
+    "raw_name": "Luuk Herssen",
+    "cn_name": "陆·赫斯",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_54_UI.png"
+  },
+  {
+    "name": "Lucy",
+    "raw_name": "Lucy",
+    "cn_name": "露西",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_68_UI.png"
+  },
+  {
+    "name": "Taoqi",
+    "raw_name": "Taoqi",
+    "cn_name": "桃祈",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_9_UI.png"
+  },
+  {
+    "name": "Danjin",
+    "raw_name": "Danjin",
+    "cn_name": "丹瑾",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_10_UI.png"
+  },
+  {
+    "name": "Camellya",
+    "raw_name": "Camellya",
+    "cn_name": "椿",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_29_UI.png"
+  },
+  {
+    "name": "RoverHavoc",
+    "raw_name": "Rover: Havoc",
+    "cn_name": "漂泊者·湮灭",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_5_UI.png"
+  },
+  {
+    "name": "RoverHavoc2",
+    "raw_name": "Rover: Havoc",
+    "cn_name": "漂泊者·湮灭",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4_UI.png"
+  },
+  {
+    "name": "Roccia",
+    "raw_name": "Roccia",
+    "cn_name": "洛可可",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_33_UI.png"
+  },
+  {
+    "name": "Cantarella",
+    "raw_name": "Cantarella",
+    "cn_name": "坎特蕾拉",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_34_UI.png"
+  },
+  {
+    "name": "Phrolova",
+    "raw_name": "Phrolova",
+    "cn_name": "弗洛洛",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/3.8/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_41_UI.png"
+  }
+]

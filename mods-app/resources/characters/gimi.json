@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "KamisatoAyaka",
+    "raw_name": "Kamisato Ayaka",
+    "cn_name": "神里绫华",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ayaka.png"
+  },
+  {
+    "name": "Jean",
+    "raw_name": "Jean",
+    "cn_name": "琴",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Qin.png"
+  },
+  {
+    "name": "Aether",
+    "raw_name": "Aether",
+    "cn_name": "空",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_PlayerBoy.png"
+  },
+  {
+    "name": "Lisa",
+    "raw_name": "Lisa",
+    "cn_name": "丽莎",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Lisa.png"
+  },
+  {
+    "name": "Lumine",
+    "raw_name": "Lumine",
+    "cn_name": "荧",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_PlayerGirl.png"
+  },
+  {
+    "name": "Barbara",
+    "raw_name": "Barbara",
+    "cn_name": "芭芭拉",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Barbara.png"
+  },
+  {
+    "name": "Kaeya",
+    "raw_name": "Kaeya",
+    "cn_name": "凯亚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kaeya.png"
+  },
+  {
+    "name": "Diluc",
+    "raw_name": "Diluc",
+    "cn_name": "迪卢克",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Diluc.png"
+  },
+  {
+    "name": "Razor",
+    "raw_name": "Razor",
+    "cn_name": "雷泽",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Razor.png"
+  },
+  {
+    "name": "Amber",
+    "raw_name": "Amber",
+    "cn_name": "安柏",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ambor.png"
+  },
+  {
+    "name": "Venti",
+    "raw_name": "Venti",
+    "cn_name": "温迪",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Venti.png"
+  },
+  {
+    "name": "Xiangling",
+    "raw_name": "Xiangling",
+    "cn_name": "香菱",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Xiangling.png"
+  },
+  {
+    "name": "Beidou",
+    "raw_name": "Beidou",
+    "cn_name": "北斗",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Beidou.png"
+  },
+  {
+    "name": "Xingqiu",
+    "raw_name": "Xingqiu",
+    "cn_name": "行秋",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Xingqiu.png"
+  },
+  {
+    "name": "Xiao",
+    "raw_name": "Xiao",
+    "cn_name": "魈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Xiao.png"
+  },
+  {
+    "name": "Ningguang",
+    "raw_name": "Ningguang",
+    "cn_name": "凝光",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ningguang.png"
+  },
+  {
+    "name": "Klee",
+    "raw_name": "Klee",
+    "cn_name": "可莉",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Klee.png"
+  },
+  {
+    "name": "Zhongli",
+    "raw_name": "Zhongli",
+    "cn_name": "钟离",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Zhongli.png"
+  },
+  {
+    "name": "Fischl",
+    "raw_name": "Fischl",
+    "cn_name": "菲谢尔",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Fischl.png"
+  },
+  {
+    "name": "Bennett",
+    "raw_name": "Bennett",
+    "cn_name": "班尼特",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Bennett.png"
+  },
+  {
+    "name": "Tartaglia",
+    "raw_name": "Tartaglia",
+    "cn_name": "达达利亚",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Tartaglia.png"
+  },
+  {
+    "name": "Noelle",
+    "raw_name": "Noelle",
+    "cn_name": "诺艾尔",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Noel.png"
+  },
+  {
+    "name": "Qiqi",
+    "raw_name": "Qiqi",
+    "cn_name": "七七",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Qiqi.png"
+  },
+  {
+    "name": "Chongyun",
+    "raw_name": "Chongyun",
+    "cn_name": "重云",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Chongyun.png"
+  },
+  {
+    "name": "Ganyu",
+    "raw_name": "Ganyu",
+    "cn_name": "甘雨",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ganyu.png"
+  },
+  {
+    "name": "Albedo",
+    "raw_name": "Albedo",
+    "cn_name": "阿贝多",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Albedo.png"
+  },
+  {
+    "name": "Diona",
+    "raw_name": "Diona",
+    "cn_name": "迪奥娜",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Diona.png"
+  },
+  {
+    "name": "Mona",
+    "raw_name": "Mona",
+    "cn_name": "莫娜",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mona.png"
+  },
+  {
+    "name": "Keqing",
+    "raw_name": "Keqing",
+    "cn_name": "刻晴",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Keqing.png"
+  },
+  {
+    "name": "Sucrose",
+    "raw_name": "Sucrose",
+    "cn_name": "砂糖",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Sucrose.png"
+  },
+  {
+    "name": "Xinyan",
+    "raw_name": "Xinyan",
+    "cn_name": "辛焱",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Xinyan.png"
+  },
+  {
+    "name": "Rosaria",
+    "raw_name": "Rosaria",
+    "cn_name": "罗莎莉亚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Rosaria.png"
+  },
+  {
+    "name": "HuTao",
+    "raw_name": "Hu Tao",
+    "cn_name": "胡桃",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Hutao.png"
+  },
+  {
+    "name": "KaedeharaKazuha",
+    "raw_name": "Kaedehara Kazuha",
+    "cn_name": "枫原万叶",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kazuha.png"
+  },
+  {
+    "name": "Yanfei",
+    "raw_name": "Yanfei",
+    "cn_name": "烟绯",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Feiyan.png"
+  },
+  {
+    "name": "Yoimiya",
+    "raw_name": "Yoimiya",
+    "cn_name": "宵宫",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Yoimiya.png"
+  },
+  {
+    "name": "Thoma",
+    "raw_name": "Thoma",
+    "cn_name": "托马",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Tohma.png"
+  },
+  {
+    "name": "Eula",
+    "raw_name": "Eula",
+    "cn_name": "优菈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Eula.png"
+  },
+  {
+    "name": "RaidenShogun",
+    "raw_name": "Raiden Shogun",
+    "cn_name": "雷电将军",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Shougun.png"
+  },
+  {
+    "name": "Sayu",
+    "raw_name": "Sayu",
+    "cn_name": "早柚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Sayu.png"
+  },
+  {
+    "name": "SangonomiyaKokomi",
+    "raw_name": "Sangonomiya Kokomi",
+    "cn_name": "珊瑚宫心海",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kokomi.png"
+  },
+  {
+    "name": "Gorou",
+    "raw_name": "Gorou",
+    "cn_name": "五郎",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Gorou.png"
+  },
+  {
+    "name": "KujouSara",
+    "raw_name": "Kujou Sara",
+    "cn_name": "九条裟罗",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Sara.png"
+  },
+  {
+    "name": "AratakiItto",
+    "raw_name": "Arataki Itto",
+    "cn_name": "荒泷一斗",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Itto.png"
+  },
+  {
+    "name": "YaeMiko",
+    "raw_name": "Yae Miko",
+    "cn_name": "八重神子",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Yae.png"
+  },
+  {
+    "name": "ShikanoinHeizou",
+    "raw_name": "Shikanoin Heizou",
+    "cn_name": "鹿野院平藏",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Heizo.png"
+  },
+  {
+    "name": "Yelan",
+    "raw_name": "Yelan",
+    "cn_name": "夜兰",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Yelan.png"
+  },
+  {
+    "name": "Kirara",
+    "raw_name": "Kirara",
+    "cn_name": "绮良良",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Momoka.png"
+  },
+  {
+    "name": "Aloy",
+    "raw_name": "Aloy",
+    "cn_name": "埃洛伊",
+    "rarity": "",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Aloy.png"
+  },
+  {
+    "name": "Shenhe",
+    "raw_name": "Shenhe",
+    "cn_name": "申鹤",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Shenhe.png"
+  },
+  {
+    "name": "YunJin",
+    "raw_name": "Yun Jin",
+    "cn_name": "云堇",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Yunjin.png"
+  },
+  {
+    "name": "KukiShinobu",
+    "raw_name": "Kuki Shinobu",
+    "cn_name": "久岐忍",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Shinobu.png"
+  },
+  {
+    "name": "KamisatoAyato",
+    "raw_name": "Kamisato Ayato",
+    "cn_name": "神里绫人",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ayato.png"
+  },
+  {
+    "name": "Collei",
+    "raw_name": "Collei",
+    "cn_name": "柯莱",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Collei.png"
+  },
+  {
+    "name": "Dori",
+    "raw_name": "Dori",
+    "cn_name": "多莉",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Dori.png"
+  },
+  {
+    "name": "Tighnari",
+    "raw_name": "Tighnari",
+    "cn_name": "提纳里",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Tighnari.png"
+  },
+  {
+    "name": "Nilou",
+    "raw_name": "Nilou",
+    "cn_name": "妮露",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Nilou.png"
+  },
+  {
+    "name": "Cyno",
+    "raw_name": "Cyno",
+    "cn_name": "赛诺",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Cyno.png"
+  },
+  {
+    "name": "Candace",
+    "raw_name": "Candace",
+    "cn_name": "坎蒂丝",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Candace.png"
+  },
+  {
+    "name": "Nahida",
+    "raw_name": "Nahida",
+    "cn_name": "纳西妲",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Nahida.png"
+  },
+  {
+    "name": "Layla",
+    "raw_name": "Layla",
+    "cn_name": "莱依拉",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Layla.png"
+  },
+  {
+    "name": "Wanderer",
+    "raw_name": "Wanderer",
+    "cn_name": "流浪者",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Wanderer.png"
+  },
+  {
+    "name": "Faruzan",
+    "raw_name": "Faruzan",
+    "cn_name": "珐露珊",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Faruzan.png"
+  },
+  {
+    "name": "Yaoyao",
+    "raw_name": "Yaoyao",
+    "cn_name": "瑶瑶",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Yaoyao.png"
+  },
+  {
+    "name": "Alhaitham",
+    "raw_name": "Alhaitham",
+    "cn_name": "艾尔海森",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Alhatham.png"
+  },
+  {
+    "name": "Dehya",
+    "raw_name": "Dehya",
+    "cn_name": "迪希雅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Dehya.png"
+  },
+  {
+    "name": "Mika",
+    "raw_name": "Mika",
+    "cn_name": "米卡",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mika.png"
+  },
+  {
+    "name": "Kaveh",
+    "raw_name": "Kaveh",
+    "cn_name": "卡维",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kaveh.png"
+  },
+  {
+    "name": "Baizhu",
+    "raw_name": "Baizhu",
+    "cn_name": "白术",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Baizhuer.png"
+  },
+  {
+    "name": "Lynette",
+    "raw_name": "Lynette",
+    "cn_name": "琳妮特",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Linette.png"
+  },
+  {
+    "name": "Lyney",
+    "raw_name": "Lyney",
+    "cn_name": "林尼",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Liney.png"
+  },
+  {
+    "name": "Freminet",
+    "raw_name": "Freminet",
+    "cn_name": "菲米尼",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Freminet.png"
+  },
+  {
+    "name": "Wriothesley",
+    "raw_name": "Wriothesley",
+    "cn_name": "莱欧斯利",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Wriothesley.png"
+  },
+  {
+    "name": "Neuvillette",
+    "raw_name": "Neuvillette",
+    "cn_name": "那维莱特",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Neuvillette.png"
+  },
+  {
+    "name": "Charlotte",
+    "raw_name": "Charlotte",
+    "cn_name": "夏洛蒂",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Charlotte.png"
+  },
+  {
+    "name": "Furina",
+    "raw_name": "Furina",
+    "cn_name": "芙宁娜",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Furina.png"
+  },
+  {
+    "name": "Chevreuse",
+    "raw_name": "Chevreuse",
+    "cn_name": "夏沃蕾",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Chevreuse.png"
+  },
+  {
+    "name": "Navia",
+    "raw_name": "Navia",
+    "cn_name": "娜维娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Navia.png"
+  },
+  {
+    "name": "Gaming",
+    "raw_name": "Gaming",
+    "cn_name": "嘉明",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Gaming.png"
+  },
+  {
+    "name": "Xianyun",
+    "raw_name": "Xianyun",
+    "cn_name": "闲云",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Liuyun.png"
+  },
+  {
+    "name": "Chiori",
+    "raw_name": "Chiori",
+    "cn_name": "千织",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Chiori.png"
+  },
+  {
+    "name": "Sigewinne",
+    "raw_name": "Sigewinne",
+    "cn_name": "希格雯",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Sigewinne.png"
+  },
+  {
+    "name": "Arlecchino",
+    "raw_name": "Arlecchino",
+    "cn_name": "阿蕾奇诺",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Arlecchino.png"
+  },
+  {
+    "name": "Sethos",
+    "raw_name": "Sethos",
+    "cn_name": "赛索斯",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Sethos.png"
+  },
+  {
+    "name": "Clorinde",
+    "raw_name": "Clorinde",
+    "cn_name": "克洛琳德",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Clorinde.png"
+  },
+  {
+    "name": "Emilie",
+    "raw_name": "Emilie",
+    "cn_name": "艾梅莉埃",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Emilie.png"
+  },
+  {
+    "name": "Kachina",
+    "raw_name": "Kachina",
+    "cn_name": "卡齐娜",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kachina.png"
+  },
+  {
+    "name": "Kinich",
+    "raw_name": "Kinich",
+    "cn_name": "基尼奇",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Kinich.png"
+  },
+  {
+    "name": "Mualani",
+    "raw_name": "Mualani",
+    "cn_name": "玛拉妮",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mualani.png"
+  },
+  {
+    "name": "Xilonen",
+    "raw_name": "Xilonen",
+    "cn_name": "希诺宁",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Xilonen.png"
+  },
+  {
+    "name": "Chasca",
+    "raw_name": "Chasca",
+    "cn_name": "恰斯卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Chasca.png"
+  },
+  {
+    "name": "Ororon",
+    "raw_name": "Ororon",
+    "cn_name": "欧洛伦",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Olorun.png"
+  },
+  {
+    "name": "Mavuika",
+    "raw_name": "Mavuika",
+    "cn_name": "玛薇卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mavuika.png"
+  },
+  {
+    "name": "Citlali",
+    "raw_name": "Citlali",
+    "cn_name": "茜特菈莉",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Citlali.png"
+  },
+  {
+    "name": "LanYan",
+    "raw_name": "Lan Yan",
+    "cn_name": "蓝砚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Lanyan.png"
+  },
+  {
+    "name": "YumemizukiMizuki",
+    "raw_name": "Yumemizuki Mizuki",
+    "cn_name": "梦见月瑞希",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mizuki.png"
+  },
+  {
+    "name": "Iansan",
+    "raw_name": "Iansan",
+    "cn_name": "伊安珊",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Iansan.png"
+  },
+  {
+    "name": "Varesa",
+    "raw_name": "Varesa",
+    "cn_name": "瓦雷莎",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Varesa.png"
+  },
+  {
+    "name": "Escoffier",
+    "raw_name": "Escoffier",
+    "cn_name": "爱可菲",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Escoffier.png"
+  },
+  {
+    "name": "Ifa",
+    "raw_name": "Ifa",
+    "cn_name": "伊法",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ifa.png"
+  },
+  {
+    "name": "Skirk",
+    "raw_name": "Skirk",
+    "cn_name": "丝柯克",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_SkirkNew.png"
+  },
+  {
+    "name": "Dahlia",
+    "raw_name": "Dahlia",
+    "cn_name": "塔利雅",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Dahlia.png"
+  },
+  {
+    "name": "Ineffa",
+    "raw_name": "Ineffa",
+    "cn_name": "伊涅芙",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Ineffa.png"
+  },
+  {
+    "name": "Lauma",
+    "raw_name": "Lauma",
+    "cn_name": "菈乌玛",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Lauma.png"
+  },
+  {
+    "name": "Flins",
+    "raw_name": "Flins",
+    "cn_name": "菲林斯",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Flins.png"
+  },
+  {
+    "name": "Aino",
+    "raw_name": "Aino",
+    "cn_name": "爱诺",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Aino.png"
+  },
+  {
+    "name": "Nefer",
+    "raw_name": "Nefer",
+    "cn_name": "奈芙尔",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Nefer.png"
+  },
+  {
+    "name": "Durin",
+    "raw_name": "Durin",
+    "cn_name": "杜林",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Durin.png"
+  },
+  {
+    "name": "Jahoda",
+    "raw_name": "Jahoda",
+    "cn_name": "雅珂达",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Jahoda.png"
+  },
+  {
+    "name": "Columbina",
+    "raw_name": "Columbina",
+    "cn_name": "哥伦比娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Columbina.png"
+  },
+  {
+    "name": "Zibai",
+    "raw_name": "Zibai",
+    "cn_name": "兹白",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Zibai.png"
+  },
+  {
+    "name": "Illuga",
+    "raw_name": "Illuga",
+    "cn_name": "叶洛亚",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Illuga.png"
+  },
+  {
+    "name": "Varka",
+    "raw_name": "Varka",
+    "cn_name": "法尔伽",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Varka.png"
+  },
+  {
+    "name": "Lohen",
+    "raw_name": "Lohen",
+    "cn_name": "洛恩",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Lohen.png"
+  },
+  {
+    "name": "Linnea",
+    "raw_name": "Linnea",
+    "cn_name": "莉奈娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Linnea.png"
+  },
+  {
+    "name": "Nicole",
+    "raw_name": "Nicole",
+    "cn_name": "尼可",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Nicole.png"
+  },
+  {
+    "name": "Prune",
+    "raw_name": "Prune",
+    "cn_name": "布伦妮",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Prune.png"
+  },
+  {
+    "name": "Sandrone",
+    "raw_name": "Sandrone",
+    "cn_name": "桑多涅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_MarionetteNew.png"
+  },
+  {
+    "name": "Mitya",
+    "raw_name": "Mitya",
+    "cn_name": "米提亚",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Mitya.png"
+  },
+  {
+    "name": "Valeriy",
+    "raw_name": "Valeriy",
+    "cn_name": "瓦列里",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Valeriy.png"
+  },
+  {
+    "name": "Vodyanitsa",
+    "raw_name": "Vodyanitsa",
+    "cn_name": "沃雅妮莎",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Vodyanitsa.png"
+  },
+  {
+    "name": "Vesna",
+    "raw_name": "Vesna",
+    "cn_name": "薇斯纳",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Vesna.png"
+  },
+  {
+    "name": "Danica",
+    "raw_name": "Danica",
+    "cn_name": "达妮卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Danica.png"
+  },
+  {
+    "name": "Alyosha",
+    "raw_name": "Alyosha",
+    "cn_name": "阿罗夏",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Alyosha.png"
+  },
+  {
+    "name": "Anastasya",
+    "raw_name": "Anastasya",
+    "cn_name": "安娜丝塔夏",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png"
+  },
+  {
+    "name": "Odette",
+    "raw_name": "Odette",
+    "cn_name": "奥黛塔",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://enka.network/ui/UI_AvatarIcon_Odette.png"
+  }
+]

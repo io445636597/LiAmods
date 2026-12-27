@@ -1,0 +1,714 @@
+[
+  {
+    "name": "March7th",
+    "raw_name": "March 7th",
+    "cn_name": "三月七",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1001.png"
+  },
+  {
+    "name": "DanHeng",
+    "raw_name": "Dan Heng",
+    "cn_name": "丹恒",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1002.png"
+  },
+  {
+    "name": "Himeko",
+    "raw_name": "Himeko",
+    "cn_name": "姬子",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1003.png"
+  },
+  {
+    "name": "Welt",
+    "raw_name": "Welt",
+    "cn_name": "瓦尔特",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1004.png"
+  },
+  {
+    "name": "Kafka",
+    "raw_name": "Kafka",
+    "cn_name": "卡芙卡",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1005.png"
+  },
+  {
+    "name": "SilverWolf",
+    "raw_name": "Silver Wolf",
+    "cn_name": "银狼",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1006.png"
+  },
+  {
+    "name": "Arlan",
+    "raw_name": "Arlan",
+    "cn_name": "阿兰",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1008.png"
+  },
+  {
+    "name": "Asta",
+    "raw_name": "Asta",
+    "cn_name": "艾丝妲",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1009.png"
+  },
+  {
+    "name": "Herta",
+    "raw_name": "Herta",
+    "cn_name": "黑塔",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1013.png"
+  },
+  {
+    "name": "Saber",
+    "raw_name": "Saber",
+    "cn_name": "Saber",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1014.png"
+  },
+  {
+    "name": "Archer",
+    "raw_name": "Archer",
+    "cn_name": "Archer",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1015.png"
+  },
+  {
+    "name": "Bronya",
+    "raw_name": "Bronya",
+    "cn_name": "布洛妮娅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1101.png"
+  },
+  {
+    "name": "Seele",
+    "raw_name": "Seele",
+    "cn_name": "希儿",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1102.png"
+  },
+  {
+    "name": "Serval",
+    "raw_name": "Serval",
+    "cn_name": "希露瓦",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1103.png"
+  },
+  {
+    "name": "Gepard",
+    "raw_name": "Gepard",
+    "cn_name": "杰帕德",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1104.png"
+  },
+  {
+    "name": "Natasha",
+    "raw_name": "Natasha",
+    "cn_name": "娜塔莎",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1105.png"
+  },
+  {
+    "name": "Pela",
+    "raw_name": "Pela",
+    "cn_name": "佩拉",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1106.png"
+  },
+  {
+    "name": "Clara",
+    "raw_name": "Clara",
+    "cn_name": "克拉拉",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1107.png"
+  },
+  {
+    "name": "Sampo",
+    "raw_name": "Sampo",
+    "cn_name": "桑博",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1108.png"
+  },
+  {
+    "name": "Hook",
+    "raw_name": "Hook",
+    "cn_name": "虎克",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1109.png"
+  },
+  {
+    "name": "Lynx",
+    "raw_name": "Lynx",
+    "cn_name": "玲可",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1110.png"
+  },
+  {
+    "name": "Luka",
+    "raw_name": "Luka",
+    "cn_name": "卢卡",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1111.png"
+  },
+  {
+    "name": "TopazNumby",
+    "raw_name": "Topaz & Numby",
+    "cn_name": "托帕&账账",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1112.png"
+  },
+  {
+    "name": "Qingque",
+    "raw_name": "Qingque",
+    "cn_name": "青雀",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1201.png"
+  },
+  {
+    "name": "Tingyun",
+    "raw_name": "Tingyun",
+    "cn_name": "停云",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1202.png"
+  },
+  {
+    "name": "Luocha",
+    "raw_name": "Luocha",
+    "cn_name": "罗刹",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1203.png"
+  },
+  {
+    "name": "JingYuan",
+    "raw_name": "Jing Yuan",
+    "cn_name": "景元",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1204.png"
+  },
+  {
+    "name": "Blade",
+    "raw_name": "Blade",
+    "cn_name": "刃",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1205.png"
+  },
+  {
+    "name": "Sushang",
+    "raw_name": "Sushang",
+    "cn_name": "素裳",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1206.png"
+  },
+  {
+    "name": "Yukong",
+    "raw_name": "Yukong",
+    "cn_name": "驭空",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1207.png"
+  },
+  {
+    "name": "FuXuan",
+    "raw_name": "Fu Xuan",
+    "cn_name": "符玄",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1208.png"
+  },
+  {
+    "name": "Yanqing",
+    "raw_name": "Yanqing",
+    "cn_name": "彦卿",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1209.png"
+  },
+  {
+    "name": "Guinaifen",
+    "raw_name": "Guinaifen",
+    "cn_name": "桂乃芬",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1210.png"
+  },
+  {
+    "name": "Bailu",
+    "raw_name": "Bailu",
+    "cn_name": "白露",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1211.png"
+  },
+  {
+    "name": "Jingliu",
+    "raw_name": "Jingliu",
+    "cn_name": "镜流",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1212.png"
+  },
+  {
+    "name": "DanHengImbibitorLunae",
+    "raw_name": "Dan Heng • Imbibitor Lunae",
+    "cn_name": "丹恒•饮月",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1213.png"
+  },
+  {
+    "name": "Xueyi",
+    "raw_name": "Xueyi",
+    "cn_name": "雪衣",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1214.png"
+  },
+  {
+    "name": "Hanya",
+    "raw_name": "Hanya",
+    "cn_name": "寒鸦",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1215.png"
+  },
+  {
+    "name": "Huohuo",
+    "raw_name": "Huohuo",
+    "cn_name": "藿藿",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1217.png"
+  },
+  {
+    "name": "Jiaoqiu",
+    "raw_name": "Jiaoqiu",
+    "cn_name": "椒丘",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1218.png"
+  },
+  {
+    "name": "Feixiao",
+    "raw_name": "Feixiao",
+    "cn_name": "飞霄",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1220.png"
+  },
+  {
+    "name": "Yunli",
+    "raw_name": "Yunli",
+    "cn_name": "云璃",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1221.png"
+  },
+  {
+    "name": "Lingsha",
+    "raw_name": "Lingsha",
+    "cn_name": "灵砂",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1222.png"
+  },
+  {
+    "name": "Moze",
+    "raw_name": "Moze",
+    "cn_name": "貊泽",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1223.png"
+  },
+  {
+    "name": "March7th2",
+    "raw_name": "March 7th",
+    "cn_name": "三月七",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1224.png"
+  },
+  {
+    "name": "Fugue",
+    "raw_name": "Fugue",
+    "cn_name": "忘归人",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1225.png"
+  },
+  {
+    "name": "Gallagher",
+    "raw_name": "Gallagher",
+    "cn_name": "加拉赫",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1301.png"
+  },
+  {
+    "name": "Argenti",
+    "raw_name": "Argenti",
+    "cn_name": "银枝",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1302.png"
+  },
+  {
+    "name": "RuanMei",
+    "raw_name": "Ruan Mei",
+    "cn_name": "阮•梅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1303.png"
+  },
+  {
+    "name": "Aventurine",
+    "raw_name": "Aventurine",
+    "cn_name": "砂金",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1304.png"
+  },
+  {
+    "name": "DrRatio",
+    "raw_name": "Dr. Ratio",
+    "cn_name": "真理医生",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1305.png"
+  },
+  {
+    "name": "Sparkle",
+    "raw_name": "Sparkle",
+    "cn_name": "花火",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1306.png"
+  },
+  {
+    "name": "BlackSwan",
+    "raw_name": "Black Swan",
+    "cn_name": "黑天鹅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1307.png"
+  },
+  {
+    "name": "Acheron",
+    "raw_name": "Acheron",
+    "cn_name": "黄泉",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1308.png"
+  },
+  {
+    "name": "Robin",
+    "raw_name": "Robin",
+    "cn_name": "知更鸟",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1309.png"
+  },
+  {
+    "name": "Firefly",
+    "raw_name": "Firefly",
+    "cn_name": "流萤",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1310.png"
+  },
+  {
+    "name": "Misha",
+    "raw_name": "Misha",
+    "cn_name": "米沙",
+    "rarity": "4",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1312.png"
+  },
+  {
+    "name": "Sunday",
+    "raw_name": "Sunday",
+    "cn_name": "星期日",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1313.png"
+  },
+  {
+    "name": "Jade",
+    "raw_name": "Jade",
+    "cn_name": "翡翠",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1314.png"
+  },
+  {
+    "name": "Boothill",
+    "raw_name": "Boothill",
+    "cn_name": "波提欧",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1315.png"
+  },
+  {
+    "name": "Rappa",
+    "raw_name": "Rappa",
+    "cn_name": "乱破",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1317.png"
+  },
+  {
+    "name": "TheDahlia",
+    "raw_name": "The Dahlia",
+    "cn_name": "大丽花",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1321.png"
+  },
+  {
+    "name": "TheHerta",
+    "raw_name": "The Herta",
+    "cn_name": "大黑塔",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1401.png"
+  },
+  {
+    "name": "Aglaea",
+    "raw_name": "Aglaea",
+    "cn_name": "阿格莱雅",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1402.png"
+  },
+  {
+    "name": "Tribbie",
+    "raw_name": "Tribbie",
+    "cn_name": "缇宝",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1403.png"
+  },
+  {
+    "name": "Mydei",
+    "raw_name": "Mydei",
+    "cn_name": "万敌",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1404.png"
+  },
+  {
+    "name": "Anaxa",
+    "raw_name": "Anaxa",
+    "cn_name": "那刻夏",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1405.png"
+  },
+  {
+    "name": "Cipher",
+    "raw_name": "Cipher",
+    "cn_name": "赛飞儿",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1406.png"
+  },
+  {
+    "name": "Castorice",
+    "raw_name": "Castorice",
+    "cn_name": "遐蝶",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1407.png"
+  },
+  {
+    "name": "Phainon",
+    "raw_name": "Phainon",
+    "cn_name": "白厄",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1408.png"
+  },
+  {
+    "name": "Hyacine",
+    "raw_name": "Hyacine",
+    "cn_name": "风堇",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1409.png"
+  },
+  {
+    "name": "Hysilens",
+    "raw_name": "Hysilens",
+    "cn_name": "海瑟音",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1410.png"
+  },
+  {
+    "name": "Cerydra",
+    "raw_name": "Cerydra",
+    "cn_name": "刻律德菈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1412.png"
+  },
+  {
+    "name": "Evernight",
+    "raw_name": "Evernight",
+    "cn_name": "长夜月",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1413.png"
+  },
+  {
+    "name": "DanHengPermansorTerrae",
+    "raw_name": "Dan Heng • Permansor Terrae",
+    "cn_name": "丹恒•腾荒",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1414.png"
+  },
+  {
+    "name": "Cyrene",
+    "raw_name": "Cyrene",
+    "cn_name": "昔涟",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1415.png"
+  },
+  {
+    "name": "Sparxie",
+    "raw_name": "Sparxie",
+    "cn_name": "火花",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1501.png"
+  },
+  {
+    "name": "YaoGuang",
+    "raw_name": "Yao Guang",
+    "cn_name": "爻光",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1502.png"
+  },
+  {
+    "name": "Pearl",
+    "raw_name": "Pearl",
+    "cn_name": "真珠",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1503.png"
+  },
+  {
+    "name": "Ashveil",
+    "raw_name": "Ashveil",
+    "cn_name": "不死途",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1504.png"
+  },
+  {
+    "name": "Evanescia",
+    "raw_name": "Evanescia",
+    "cn_name": "绯英",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1505.png"
+  },
+  {
+    "name": "SilverWolfLV999",
+    "raw_name": "Silver Wolf LV.999",
+    "cn_name": "银狼LV.999",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1506.png"
+  },
+  {
+    "name": "MortenaxBlade",
+    "raw_name": "Mortenax Blade",
+    "cn_name": "千冶•刃",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1507.png"
+  },
+  {
+    "name": "RinTohsaka",
+    "raw_name": "Rin Tohsaka",
+    "cn_name": "远坂凛",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1508.png"
+  },
+  {
+    "name": "Gilgamesh",
+    "raw_name": "Gilgamesh",
+    "cn_name": "吉尔伽美什",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1509.png"
+  },
+  {
+    "name": "HimekoNova",
+    "raw_name": "Himeko • Nova",
+    "cn_name": "姬子•启行",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1510.png"
+  },
+  {
+    "name": "AeonAha",
+    "raw_name": "Aeon ★ Aha",
+    "cn_name": "星神★阿哈",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1511.png"
+  },
+  {
+    "name": "RobinSummeretto",
+    "raw_name": "Robin • Summeretto",
+    "cn_name": "知更鸟•晴歌",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1512.png"
+  },
+  {
+    "name": "AventurineWaveflair",
+    "raw_name": "Aventurine • Waveflair",
+    "cn_name": "砂金•戏浪",
+    "rarity": "5",
+    "release_date": "",
+    "avatar": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1513.png"
+  }
+]

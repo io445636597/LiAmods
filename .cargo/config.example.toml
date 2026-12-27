@@ -1,0 +1,2 @@
+[env]
+GPUI_SHADERS_DIR = { value = "mods-app/shaders", relative = true }
